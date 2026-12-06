@@ -2,8 +2,6 @@
 [playlist]
 Title1=우리들트로트
 File1=http://live06.inlive.co.kr:10440
-Title2=정다운 트로트
-File2=http://pb1.inlive.co.kr:10020
 Title3=로얄ll트로트
 File3=http://pb1.inlive.co.kr:10100
 Title4=비전트로트
